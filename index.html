@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karachi Kebab Pizzeria</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#fff8f0;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(90deg,#c8102e,#e53935);
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:48px;
+margin:0;
+}
+
+/* NAVBAR */
+
+nav{
+background:#222;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+background:url("https://images.unsplash.com/photo-1601924582975-7e6b9b6a4c0a") center/cover;
+height:350px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+}
+
+.hero h2{
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+/* PROMO */
+
+.promo{
+background:#ffeb3b;
+text-align:center;
+padding:30px;
+}
+
+.promo h2{
+color:#d32f2f;
+font-size:32px;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:30px;
+}
+
+/* MENU */
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.item{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.item h3{
+color:#c8102e;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+background:#25D366;
+color:white;
+padding:15px 25px;
+border-radius:8px;
+text-decoration:none;
+margin-top:15px;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+/* REVIEWS */
+
+.review{
+background:white;
+padding:20px;
+border-radius:10px;
+margin-bottom:15px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>KARACHI KEBAB PIZZERIA</h1>
+<p>★★★★★ I nostri clienti ci valutano 5 stelle</p>
+<p>Forno a legna • Pizza e kebab</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Galleria</a>
+<a href="#recensioni">Recensioni</a>
+<a href="#contatti">Contatti</a>
+</nav>
+
+<section class="hero">
+<h2>Pizza Tradizionale Italiana & Specialità Kebab</h2>
+</section>
+
+<section class="promo">
+<h2>PROMO PRANZO</h2>
+<p>Dalle 11:00 alle 15:00</p>
+<h1>TUTTE LE PIZZE + BIBITA SOLO 6€</h1>
+<p>(tranne pizza kebab)</p>
+</section>
+
+<div class="container">
+
+<h2 id="menu">Menu Popolare</h2>
+
+<div class="menu">
+
+<div class="item">
+<h3>Margherita</h3>
+<p>Pomodoro, mozzarella</p>
+<p><b>€5</b></p>
+</div>
+
+<div class="item">
+<h3>Diavola</h3>
+<p>Salame piccante</p>
+<p><b>€6</b></p>
+</div>
+
+<div class="item">
+<h3>Quattro Formaggi</h3>
+<p>Mozzarella, gorgonzola, parmigiano, fontina</p>
+<p><b>€6.50</b></p>
+</div>
+
+<div class="item">
+<h3>Pizza Kebab</h3>
+<p>Kebab, insalata, pomodoro</p>
+<p><b>€7.50</b></p>
+</div>
+
+</div>
+
+<a class="btn" href="https://wa.me/393207158062">Ordina su WhatsApp</a>
+
+</div>
+
+<div class="container">
+
+<h2 id="gallery">Le Nostre Specialità</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1548365328-9f547fb0953d">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65">
+
+</div>
+
+</div>
+
+<div class="container">
+
+<h2 id="recensioni">Recensioni Clienti</h2>
+
+<div class="review">
+⭐⭐⭐⭐⭐  
+"Pizza buonissima e consegna veloce!"
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐  
+"Il miglior kebab della zona."
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐  
+"Personale gentile e qualità top."
+</div>
+
+</div>
+
+<div class="container" id="contatti">
+
+<h2>Contatti</h2>
+
+<p><b>Indirizzo</b><br>
+Via Matteotti 30/B<br>
+21040 Oggiona Santo Stefano</p>
+
+<p><b>Telefono</b><br>
+320 7158062<br>
+351 1975894</p>
+
+<p><b>Orari</b><br>
+Sempre aperti 7/7<br>
+11:00 – 23:00</p>
+
+<iframe 
+src="https://maps.google.com/maps?q=Oggiona%20Santo%20Stefano&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%" height="300"></iframe>
+
+</div>
+
+<footer>
+
+<p>Karachi Kebab Pizzeria © 2026</p>
+<p>Consegna gratuita a domicilio</p>
+<p>Non siamo i soli, ma dicono che siamo i migliori!</p>
+
+</footer>
+
+</body>
+</html>
